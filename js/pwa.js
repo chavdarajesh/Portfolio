@@ -1,7 +1,7 @@
 if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('sw.js').then(registration => {
-        console.log('SW registration');
-    }).catch(error=>{
-        console.log('error',error);
-    })
+    window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function (error) {
+            console.warn('Service worker registration failed:', error);
+        });
+    });
 }

@@ -58,3 +58,6 @@
     }
 
 }
+
+/* Accent variable used by css/portfolio.css */
+:root { --accent: #72b626; }

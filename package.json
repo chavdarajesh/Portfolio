@@ -1,0 +1,12 @@
+{
+  "name": "rajesh-chavda-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Portfolio website that lists every Netlify site automatically",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "sync": "node scripts/build.js",
+    "dev": "npx netlify-cli dev"
+  }
+}

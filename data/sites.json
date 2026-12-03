@@ -1,0 +1,88 @@
+{
+ "generatedAt": null,
+ "source": "seed",
+ "count": 10,
+ "sites": [
+  {
+   "slug": "playlocalmusic",
+   "name": "playlocalmusic",
+   "title": "Play Local Music",
+   "url": "https://playlocalmusic.netlify.app",
+   "netlifyUrl": "https://playlocalmusic.netlify.app",
+   "techs": [],
+   "source": "seed"
+  },
+  {
+   "slug": "location-alarm",
+   "name": "location-alarm",
+   "title": "Location Alarm",
+   "url": "https://location-alarm.netlify.app",
+   "netlifyUrl": "https://location-alarm.netlify.app",
+   "techs": [],
+   "source": "seed"
+  },
+  {
+   "slug": "dmwp",
+   "name": "dmwp",
+   "title": "Whatsapp Direct Message",
+   "url": "https://dmwp.netlify.app",
+   "netlifyUrl": "https://dmwp.netlify.app",
+   "techs": [],
+   "source": "seed"
+  },
+  {
+   "slug": "internet-speed-test",
+   "name": "internet-speed-test",
+   "title": "Internet Speed Test",
+   "url": "https://internet-speed-test.netlify.app",
+   "netlifyUrl": "https://internet-speed-test.netlify.app",
+   "techs": [],
+   "source": "seed"
+  },
+  {
+   "slug": "screens-shot",
+   "name": "screens-shot",
+   "title": "Screens shot for web",
+   "url": "https://screens-shot.netlify.app",
+   "netlifyUrl": "https://screens-shot.netlify.app",
+   "techs": [],
+   "source": "seed"
+  },
+  {
+   "slug": "qr-codes-generate",
+   "name": "qr-codes-generate",
+   "title": "Qr Code Generator",
+   "url": "https://qr-codes-generate.netlify.app",
+   "netlifyUrl": "https://qr-codes-generate.netlify.app",
+   "techs": [],
+   "source": "seed"
+  },
+  {
+   "slug": "converter-case",
+   "name": "converter-case",
+   "title": "Convert Case",
+   "url": "https://converter-case.netlify.app",
+   "netlifyUrl": "https://converter-case.netlify.app",
+   "techs": [],
+   "source": "seed"
+  },
+  {
+   "slug": "speedo-meter",
+   "name": "speedo-meter",
+   "title": "Speedometer",
+   "url": "https://speedo-meter.netlify.app",
+   "netlifyUrl": "https://speedo-meter.netlify.app",
+   "techs": [],
+   "source": "seed"
+  },
+  {
+   "slug": "drawing-boards",
+   "name": "drawing-boards",
+   "title": "Drawing Boards",
+   "url": "https://drawing-boards.netlify.app",
+   "netlifyUrl": "https://drawing-boards.netlify.app",
+   "techs": [],
+   "source": "seed"
+  }
+ ]
+}

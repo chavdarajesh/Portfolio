@@ -58,3 +58,6 @@
     }
 
 }
+
+/* Accent variable used by css/portfolio.css */
+:root { --accent: #ffb400; }

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /index-old.html
+Disallow: /offline.html
+
+Sitemap: http://rajeshchavda.netlify.app//sitemap.xml

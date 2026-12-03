@@ -1,0 +1,171 @@
+{
+ "_readme": "Optional per-site extras. Key = Netlify site name. Fields: title, description, category, client, role, duration, techs[], tags[], image, fallbackImage, fallbackImageLarge, featured, order, hidden, url, links[{label,url}]. Add projects that are NOT on Netlify under \"__extra\".",
+ "playlocalmusic": {
+  "category": "Web App",
+  "role": "Full Stack Developer",
+  "duration": "2 month",
+  "techs": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "fallbackImage": "img/projects/project-2.png",
+  "fallbackImageLarge": "img/projects/project-2-big.png",
+  "order": 2,
+  "title": "Play Local Music"
+ },
+ "location-alarm": {
+  "category": "Web App",
+  "role": "Backend Developer",
+  "duration": "5 months",
+  "techs": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "fallbackImage": "img/projects/project-3.png",
+  "fallbackImageLarge": "img/projects/project-3-big.png",
+  "order": 3,
+  "title": "Location Alarm"
+ },
+ "dmwp": {
+  "category": "Web App",
+  "role": "Manager",
+  "duration": "1 Month",
+  "techs": [
+   "Jira",
+   "Bitbucket",
+   "Google Sheets"
+  ],
+  "fallbackImage": "img/projects/project-4.png",
+  "fallbackImageLarge": "img/projects/project-4-big.png",
+  "order": 4,
+  "title": "Whatsapp Direct Message"
+ },
+ "internet-speed-test": {
+  "category": "Web App",
+  "role": "Frontend Developer",
+  "duration": "4 months",
+  "techs": [
+   "HTML",
+   "CSS",
+   "jQuery"
+  ],
+  "fallbackImage": "img/projects/project-5.png",
+  "fallbackImageLarge": "img/projects/project-5-big.png",
+  "order": 5,
+  "title": "Internet Speed Test"
+ },
+ "screens-shot": {
+  "category": "Web App",
+  "role": "Tech Lead",
+  "duration": "4 months",
+  "techs": [
+   "JavaScript"
+  ],
+  "fallbackImage": "img/projects/project-6.png",
+  "fallbackImageLarge": "img/projects/project-6-big.png",
+  "order": 6,
+  "title": "Screens shot for web"
+ },
+ "qr-codes-generate": {
+  "category": "Web App",
+  "role": "Backend Developer",
+  "duration": "10 months",
+  "techs": [
+   "Google",
+   "JavaScript"
+  ],
+  "fallbackImage": "img/projects/project-7.png",
+  "fallbackImageLarge": "img/projects/project-7-big.png",
+  "order": 7,
+  "title": "Qr Code Generator"
+ },
+ "converter-case": {
+  "category": "Website & Extensions",
+  "role": "Frontend Developer",
+  "duration": "1 Year",
+  "techs": [
+   "React"
+  ],
+  "fallbackImage": "img/projects/project-8.png",
+  "fallbackImageLarge": "img/projects/project-8-big.png",
+  "order": 8,
+  "title": "Convert Case"
+ },
+ "speedo-meter": {
+  "category": "Web App",
+  "role": "Frontend Developer",
+  "duration": "1 Year",
+  "techs": [
+   "Google",
+   "JavaScript"
+  ],
+  "fallbackImage": "img/projects/project-9.png",
+  "fallbackImageLarge": "img/projects/project-9-big.png",
+  "order": 9,
+  "title": "Speedometer"
+ },
+ "rajeshchavdafarm": {
+  "category": "Website",
+  "role": "Frontend Developer",
+  "duration": "5 Month",
+  "techs": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "fallbackImage": "img/projects/project-10.png",
+  "fallbackImageLarge": "img/projects/project-10-big.png",
+  "order": 10,
+  "title": "Rajesh Chavda Farm - Bhoddar"
+ },
+ "wedding-reminder": {
+  "category": "Website",
+  "role": "Frontend Developer",
+  "duration": "2 Month",
+  "techs": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Google"
+  ],
+  "fallbackImage": "img/projects/project-11.png",
+  "fallbackImageLarge": "img/projects/project-11-big.png",
+  "order": 11,
+  "title": "Rajesh & Sharda's Wedding Reminder"
+ },
+ "drawing-boards": {
+  "category": "Web App",
+  "role": "Full Stack Developer",
+  "duration": "2 Month",
+  "techs": [
+   "HTML",
+   "CSS",
+   "JavaScript"
+  ],
+  "fallbackImage": "img/projects/project-12.jpg",
+  "fallbackImageLarge": "img/projects/project-12-big.jpg",
+  "order": 12,
+  "title": "Drawing Boards"
+ },
+ "__extra": [
+  {
+   "slug": "morden-shop",
+   "name": "morden-shop",
+   "title": "Morden Shop",
+   "url": "http://e-commerces.free.nf",
+   "source": "manual",
+   "category": "Website",
+   "role": "Full Stack Developer",
+   "duration": "3 months",
+   "techs": [
+    "WordPress",
+    "PHP"
+   ],
+   "fallbackImage": "img/projects/project-1.jpg",
+   "fallbackImageLarge": "img/projects/project-1-big.jpg",
+   "order": 1
+  }
+ ]
+}

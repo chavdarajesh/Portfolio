@@ -1,47 +1,132 @@
-<!DOCTYPE html><html lang="en"><head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
    <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <meta name="description" content="Chavda Rajesh - Personal Portfolio" />
-   <meta name="keywords"
-       content="blog, business card, creative, creative portfolio, cv , online resume, personal, portfolio, professional cv, responsive portfolio, resume, resume , vcard" />
-   <meta name="author" content="Chavda Rajesh" />
-   <meta name="theme-color" content="#FFFFFF" />
-   <meta name="apple-mobile-web-app-title" content="Chavda Rajesh">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+   <!-- ========== Primary SEO ========== -->
+   <title>Rajesh Chavda | Freelance Web Developer in Porbandar, Gujarat – Portfolio</title>
+   <meta name="description" content="Portfolio of Rajesh Chavda, a freelance web developer in Porbandar, Gujarat, India. Browse live websites and web apps – and hire me for your next project.">
+   <meta name="keywords" content="Rajesh Chavda, Chavda Rajesh, freelance web developer, web developer Porbandar, web developer Gujarat, full stack developer, frontend developer, WordPress developer, PHP developer, JavaScript developer, React developer, web apps, portfolio, hire web developer India">
+   <meta name="author" content="Rajesh Chavda">
+   <meta name="creator" content="Rajesh Chavda">
+   <meta name="publisher" content="Rajesh Chavda">
+   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+   <link rel="canonical" href="http://rajeshchavda.netlify.app//">
+   <link rel="alternate" hreflang="en" href="http://rajeshchavda.netlify.app//">
+   <link rel="alternate" hreflang="x-default" href="http://rajeshchavda.netlify.app//">
+   <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+
+   <!-- ========== Open Graph (Facebook, LinkedIn, WhatsApp) ========== -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Rajesh Chavda – Portfolio">
+   <meta property="og:title" content="Rajesh Chavda | Freelance Web Developer in Porbandar, Gujarat">
+   <meta property="og:description" content="Browse live websites and web apps built by Rajesh Chavda – a freelance web developer in Porbandar, Gujarat, India.">
+   <meta property="og:url" content="http://rajeshchavda.netlify.app//">
+   <meta property="og:locale" content="en_IN">
+   <meta property="og:image" content="http://rajeshchavda.netlify.app//images/manifest/SSw1.png">
+   <meta property="og:image:secure_url" content="http://rajeshchavda.netlify.app//images/manifest/SSw1.png">
+   <meta property="og:image:type" content="image/png">
+   <meta property="og:image:width" content="1920">
+   <meta property="og:image:height" content="871">
+   <meta property="og:image:alt" content="Rajesh Chavda – freelance web developer portfolio">
+
+   <!-- ========== Twitter / X ========== -->
+   <meta name="twitter:card" content="summary_large_image">
+   <meta name="twitter:title" content="Rajesh Chavda | Freelance Web Developer in Porbandar, Gujarat">
+   <meta name="twitter:description" content="Browse live websites and web apps built by Rajesh Chavda – freelance web developer, India.">
+   <meta name="twitter:image" content="http://rajeshchavda.netlify.app//images/manifest/SSw1.png">
+   <meta name="twitter:image:alt" content="Rajesh Chavda – freelance web developer portfolio">
+
+   <!-- ========== Local / geo ========== -->
+   <meta name="geo.region" content="IN-GJ">
+   <meta name="geo.placename" content="Porbandar">
+   <meta name="language" content="English">
+
+   <!-- ========== Device / PWA ========== -->
+   <meta name="application-name" content="Rajesh Chavda">
+   <meta name="color-scheme" content="light dark">
+   <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+   <meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)">
+   <meta name="format-detection" content="telephone=no">
+   <meta name="referrer" content="strict-origin-when-cross-origin">
+   <meta name="mobile-web-app-capable" content="yes">
+   <meta name="apple-mobile-web-app-title" content="Rajesh Chavda">
    <meta name="apple-mobile-web-app-capable" content="yes">
    <meta name="apple-mobile-web-app-status-bar-style" content="black">
-   <title>Chavda Rajesh - Personal Portfolio Website </title>
 
+   <link rel="icon" type="image/x-icon" href="./images/favicon/favicon.ico">
+   <link rel="icon" type="image/png" sizes="192x192" href="./images/manifest/icon-192x192.png">
+   <link rel="apple-touch-icon" href="./images/manifest/main.png">
+   <link rel="manifest" href="./manifest.json">
 
-      <link rel="icon" type="image/ico" href="./images/favicon/favicon.ico">
-      
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-      <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-      <!-- Main CSS File -->
-      <link rel="stylesheet" type="text/css" href="css/style.css">
-      <!-- Main Color File -->
-      <script>
-         const ThemeColourLocalStorageValue = localStorage.getItem("theme_colour");
-         if (ThemeColourLocalStorageValue) {
-             let index_css_link = document.createElement('link');
-             index_css_link.href = 'css/skins/' + ThemeColourLocalStorageValue + '.css';
-             index_css_link.rel = 'stylesheet';
-             document.getElementsByTagName('head')[0].appendChild(index_css_link);
-         } else {
-             localStorage.setItem("theme_colour", 'green');
-             let index_css_link = document.createElement('link');
-             index_css_link.href = 'css/skins/green.css';
-             index_css_link.rel = 'stylesheet';
-             document.getElementsByTagName('head')[0].appendChild(index_css_link);
-            }
-            </script>
-      <!-- Color Switcher - Only Demo -->
-      <link rel="stylesheet" type="text/css" href="css/colorswitcher.css">
+   <!-- ========== Fonts & CSS ========== -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+   <link rel="stylesheet" type="text/css" href="css/style.css">
+   <script>
+      /* Apply saved accent colour (guarded: storage can be blocked) */
+      (function () {
+         var colour = 'green';
+         try { colour = localStorage.getItem('theme_colour') || 'green'; localStorage.setItem('theme_colour', colour); } catch (e) {}
+         var l = document.createElement('link');
+         l.rel = 'stylesheet'; l.href = 'css/skins/' + colour + '.css';
+         document.head.appendChild(l);
+      })();
+   </script>
+   <!-- Color Switcher - Only Demo -->
+   <link rel="stylesheet" type="text/css" href="css/colorswitcher.css">
+   <!-- Portfolio 2.0: search, filters, dynamic grid -->
+   <link rel="stylesheet" type="text/css" href="css/portfolio.css">
 
-    <link rel="manifest" href="./manifest.json">
-    <link rel="apple-touch-icon" href="./images/manifest/main.png">
-   </head>
+   <!-- ========== Structured data (JSON-LD) ========== -->
+   <script type="application/ld+json">
+   {
+     "@context": "https://schema.org",
+     "@graph": [
+       {
+         "@type": "WebSite",
+         "@id": "http://rajeshchavda.netlify.app//#website",
+         "url": "http://rajeshchavda.netlify.app//",
+         "name": "Rajesh Chavda – Portfolio",
+         "description": "Portfolio of Rajesh Chavda, a freelance web developer in Porbandar, Gujarat, India.",
+         "inLanguage": "en",
+         "publisher": { "@id": "http://rajeshchavda.netlify.app//#person" }
+       },
+       {
+         "@type": "Person",
+         "@id": "http://rajeshchavda.netlify.app//#person",
+         "name": "Rajesh Chavda",
+         "alternateName": "Chavda Rajesh",
+         "url": "http://rajeshchavda.netlify.app//",
+         "image": "http://rajeshchavda.netlify.app//img/mypicture.jpg",
+         "jobTitle": "Freelance Web Developer",
+         "email": "mailto:rajeshchavda625@gmail.com",
+         "telephone": "+918758655670",
+         "nationality": { "@type": "Country", "name": "India" },
+         "address": { "@type": "PostalAddress", "addressLocality": "Porbandar", "addressRegion": "Gujarat", "addressCountry": "IN" },
+         "knowsLanguage": ["English", "Hindi", "Gujarati"],
+         "knowsAbout": ["Web development", "JavaScript", "HTML", "CSS", "React", "WordPress", "PHP"],
+         "sameAs": ["https://www.linkedin.com/in/rajesh-chavda/", "https://github.com/chavdarajesh"]
+       },
+       {
+         "@type": "ProfilePage",
+         "@id": "http://rajeshchavda.netlify.app//#profile",
+         "url": "http://rajeshchavda.netlify.app//",
+         "name": "Rajesh Chavda | Freelance Web Developer in Porbandar, Gujarat",
+         "isPartOf": { "@id": "http://rajeshchavda.netlify.app//#website" },
+         "mainEntity": { "@id": "http://rajeshchavda.netlify.app//#person" }
+       }
+     ]
+   }
+   </script>
+   <!--LD_PROJECTS_START--><script type="application/ld+json" id="ld-projects">{"@context":"https://schema.org","@type":"ItemList","name":"Projects by Rajesh Chavda","numberOfItems":0,"itemListElement":[]}</script><!--LD_PROJECTS_END-->
+</head>
    <body class="sound-on">
+      <noscript><p style="position:relative;z-index:9999;padding:16px;margin:0;background:#fff3cd;color:#333;font:16px sans-serif">Please enable JavaScript to browse the portfolio. Project list: see the links at the bottom of this page or visit <a href="https://github.com/chavdarajesh">github.com/chavdarajesh</a>.</p></noscript>
       <div class="cursor"></div>
        <!-- Color Switcher Starts / Only Demo -->
        <div id="switcher" class="switcher">
@@ -74,7 +159,7 @@
       <!-- Home Section Starts -->
       <div class="main-section home active">
          <!-- Background shape Starts -->
-         <img src="img/shape3.png" alt="">
+         <img src="img/shape3.png" alt="" aria-hidden="true">
          <!-- Background shape Ends -->
          <!-- Main Home Content Starts -->
          <div class="home-content">
@@ -82,7 +167,7 @@
                <span class="hello">Hello!</span>
                <h1>I am <span>Rajesh</span>
                </h1>
-               <p>Freelance web developer with <span id="total-experience-years-home"></span> years experience living in porbandar and working with latitude.</p>
+               <p>Freelance web developer with <span id="total-experience-years-home"></span> years experience living in Porbandar and working with latitude.</p>
             </div>
          </div>
          <!-- Main Home Content Ends -->
@@ -106,28 +191,28 @@
          <!-- Contacts Starts -->
          <div class="contacts">
             <ul>
-               <li><a target="_blank" class="text-decoration-none color-black accent" href="tel:+918758655670">+91 8758655670</a></li>
+               <!-- <li><a target="_blank" class="text-decoration-none color-black accent" href="">+91</a></li> -->
                <li><a target="_blank" class="text-decoration-none color-black accent" href="mailto:rajeshchavda625@gmail.com">rajeshchavda625@gmail.com</a></li>
-               <li><a target="_blank" class="text-decoration-none color-black accent" href="https://maps.app.goo.gl/HQGidF6KbsnWBo9A6">Porbandar, Gujarat, India</a></li>
+               <li><a target="_blank" rel="noopener" class="text-decoration-none color-black accent" href="https://maps.app.goo.gl/HQGidF6KbsnWBo9A6">Porbandar, Gujarat, India</a></li>
             </ul>
             <!-- Social Media Profiles Starts -->
             <div class="social">
               <ul>
                  <li>
-                  <a href="https://www.linkedin.com/in/rajesh-chavda/" target="_blank">
+                  <a href="https://www.linkedin.com/in/rajesh-chavda/" target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn">
                   <i class="icon-linkedin"></i>
                   </a>
                </li>
                  <li>
-                    <a href="https://github.com/chavdarajesh" target="_blank">
+                    <a href="https://github.com/chavdarajesh" target="_blank" rel="noopener noreferrer me" aria-label="GitHub">
                     <i class="icon-github"></i>
                     </a>
                  </li>
-                 <li>
-                    <a href="https://wa.me/918758655670" target="_blank">
+                 <!-- <li>
+                    <a href="#" target="_blank" rel="noopener noreferrer me" aria-label="WhatsApp">
                     <i class="icon-whatsapp"></i>
                     </a>
-                 </li>
+                 </li> -->
               </ul>
            </div>
            <!-- Social Media Profiles Ends -->
@@ -153,7 +238,7 @@
          <!-- Skin Switcher Ends -->
          <!-- Copyright Starts -->
          <div class="leftbottom">
-           <span>© 2023 Copyright Reserved</span>
+           <span>© <span class="js-year">2026</span> Copyright Reserved</span>
            <a href="javascript:void(0); ">
              Rajesh Chavda
            </a>
@@ -192,108 +277,59 @@
             <!-- Portfolio Heading Starts -->
             <div class="heading">
                <h2>Portfolio</h2>
-               <p>A few recent design and coding projects</p>
+               <p id="pf-subtitle">Websites and web apps I have designed, built and shipped</p>
             </div>
             <!-- Portfolio Heading Ends -->
-            <!-- Portfolio Items Starts -->
-            <ul class="grid">
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-1.jpg" alt="">
-                  <div class="title">
-                     <span>Morden Shop</span>
+            <!-- Search / Filter / Sort Toolbar Starts -->
+            <div class="pf-toolbar" role="search">
+               <div class="pf-search">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+                  <input id="pf-search" type="search" placeholder="Search name, technology, type…" autocomplete="off" spellcheck="false" aria-label="Search projects">
+                  <kbd class="pf-kbd" aria-hidden="true">/</kbd>
+                  <button type="button" id="pf-search-clear" class="pf-icon-btn" aria-label="Clear search" hidden>&times;</button>
+               </div>
+               <div class="pf-controls">
+                  <button type="button" id="pf-filter-toggle" class="pf-btn" aria-expanded="false" aria-controls="pf-filters" hidden>
+                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5z"></path></svg>
+                     Filters <span id="pf-filter-count" class="pf-count-badge" hidden>0</span>
+                  </button>
+                  <label class="pf-select">
+                     <span class="pf-sr">Sort projects</span>
+                     <select id="pf-sort">
+                        <option value="newest">Newest first</option>
+                        <option value="updated">Recently updated</option>
+                        <option value="oldest">Oldest first</option>
+                        <option value="name">Name A–Z</option>
+                        <option value="name-desc">Name Z–A</option>
+                     </select>
+                  </label>
+                  <div class="pf-view" role="group" aria-label="Layout">
+                     <button type="button" id="pf-view-grid" aria-pressed="true" aria-label="Grid view" title="Grid view">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>
+                     </button>
+                     <button type="button" id="pf-view-list" aria-pressed="false" aria-label="List view" title="List view">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="4" width="18" height="4" rx="1.5"></rect><rect x="3" y="10" width="18" height="4" rx="1.5"></rect><rect x="3" y="16" width="18" height="4" rx="1.5"></rect></svg>
+                     </button>
                   </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-2.png" alt="">
-                  <div class="title">
-                     <span>Play Local Music</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-3.png" alt="">
-                  <div class="title">
-                     <span>Location Alarm</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-4.png" alt="">
-                  <div class="title">
-                     <span>Whatsapp Direct Message</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-5.png" alt="">
-                  <div class="title">
-                     <span>Internet Spped Test</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-6.png" alt="">
-                  <div class="title">
-                     <span>Screens shot for web</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-7.png" alt="">
-                  <div class="title">
-                     <span>Qr Code Generator</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-8.png" alt="">
-                  <div class="title">
-                     <span>Convert Case</span>
-                  </div>
-               </li>
-                <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-9.png" alt="">
-                  <div class="title">
-                     <span>Speedometer</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-10.png" alt="">
-                  <div class="title">
-                     <span>Rajesh Chavda Farm - Bhoddar</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-11.png" alt="">
-                  <div class="title">
-                     <span>Rajesh & Sharda's Wedding Reminder</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-               <!-- Portfolio Single Item Starts -->
-               <li class="item" onclick="openItem(this)">
-                  <img src="img/projects/project-12.jpg" alt="">
-                  <div class="title">
-                     <span>Drawing Boards</span>
-                  </div>
-               </li>
-               <!-- Portfolio Single Item Ends -->
-            </ul>
+               </div>
+            </div>
+            <div id="pf-filters" class="pf-filters" hidden>
+               <div id="pf-groups"></div>
+            </div>
+            <div class="pf-status">
+               <span id="pf-result" aria-live="polite"></span>
+               <div id="pf-active" class="pf-active"></div>
+               <button type="button" id="pf-reset" class="pf-link" hidden>Reset all</button>
+            </div>
+            <!-- Search / Filter / Sort Toolbar Ends -->
+            <!-- Portfolio Items Starts (rendered by js/portfolio.js) -->
+            <ul class="grid pf-grid is-loading" id="pf-grid"></ul>
+            <div id="pf-empty" class="pf-empty" hidden>
+               <strong>No projects match</strong>
+               <span>Try a different keyword or remove some filters.</span>
+               <button type="button" id="pf-empty-reset" class="pf-btn">Clear search &amp; filters</button>
+            </div>
+            <div class="pf-more-wrap"><button type="button" id="pf-more" class="pf-btn" hidden>Load more</button></div>
             <!-- Portfolio Items Ends -->
          </div>
          <!-- Portfolio Grid Ends -->
@@ -317,1172 +353,45 @@
          <!-- Skin Switcher Ends -->
       </div>
       <!-- Portfolio Section Ends -->
-      <!-- Portfolio Items Details Starts -->
+      <!-- Portfolio Items Details Starts (single panel, filled by js/portfolio.js) -->
       <div class="portfolio-items">
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-1">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
+         <div class="single-project-item" id="pf-detail" role="region" aria-label="Project details">
+            <div class="back-to-portfolio" onclick="backToPorfolio()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();backToPorfolio();}" role="button" tabindex="0" aria-label="Back to portfolio">
+               <div class="squares"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
             </div>
-            <!-- Back Portfolio Ends -->
             <div>
-               <!-- Portfolio Single Item Details Starts -->
                <div class="details">
                   <div class="heading">
-                     <img src="img/projects/project-1-big.jpg" alt="">
+                     <img id="pf-d-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="800" height="400">
                      <div>
                         <div>
-                           <h2>Morden Shop</h2>
-                           <span>Website</span>
+                           <h2 id="pf-d-title"></h2>
+                           <span id="pf-d-type" hidden></span>
                         </div>
                      </div>
                   </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Morden Shop</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>3 months</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Full Stack Developer</span>
-                        </li>
-                        <li>
-                           <span> Frameworks : </span>
-                           <span>WordPress, PHP</span>
-                        </li>
-                     </ul>
-                     <a href="http://e-commerces.free.nf/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
+                  <div class="content" id="pf-d-body"></div>
                </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
                <div class="arrows">
                   <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
+                     <div class="arrow up top-project" onclick="TopProject()" role="button" tabindex="0" aria-label="Previous project">
                         <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
+                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1"><path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path></svg>
+                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1"><path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path></svg>
                         </div>
                      </div>
                   </div>
                   <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
+                     <div class="arrow down bottom-project" onclick="BottomProject()" role="button" tabindex="0" aria-label="Next project">
                         <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
+                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1"><path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path></svg>
+                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1"><path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path></svg>
                         </div>
                      </div>
                   </div>
                </div>
-               <!-- Portfolio Navigation Ends -->
             </div>
          </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-2">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-2-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Play Local Music</h2>
-                           <span>Web App</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Play Local Music </span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>2 month</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Full Stack Developer</span>
-                        </li>
-                        <li>
-                           <span>Frameworks : </span>
-                           <span>HTML, CSS, Javascript</span>
-                        </li>
-                     </ul>
-                     <a href="https://playlocalmusic.netlify.app/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-3">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-3-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Location Alarm</h2>
-                           <span>Web App</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Location Alarm</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>5 months</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Backend Developer</span>
-                        </li>
-                        <li>
-                           <span>Frameworks : </span>
-                           <span>HTML, CSS, Javascript</span>
-                        </li>
-                     </ul>
-                     <a href="https://location-alarm.netlify.app/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-4">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-4-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Whatsapp Direct Message</h2>
-                           <span>Web App</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Whatsapp Direct Message</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>1 Month</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Manager</span>
-                        </li>
-                        <li>
-                           <span>Frameworks : </span>
-                           <span>Jira, Bitbucket, Google Sheets</span>
-                        </li>
-                     </ul>
-                     <a href="https://whatsappdm.netlify.app/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-5">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-5-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Internet Spped Test</h2>
-                           <span>Web App</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Internet Spped Test</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>4 months</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Frontend Developer</span>
-                        </li>
-                        <li>
-                           <span>Frameworks :</span>
-                           <span>Html, Css, jQuery</span>
-                        </li>
-                     </ul>
-                     <a href="https://internet-speed-test.netlify.app/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-6">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-6-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Screens shot for web</h2>
-                           <span>Web App</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Screens shot for web</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>4 months</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Tech Lead</span>
-                        </li>
-                        <li>
-                           <span> Frameworks : </span>
-                           <span>Javascript</span>
-                        </li>
-                     </ul>
-                     <a href="https://screens-shot.netlify.app/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-7">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-7-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Qr Code Generator</h2>
-                           <span>Web App</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Qr Code Generator</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>10 months</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Backend Developer</span>
-                        </li>
-                        <li>
-                           <span>Frameworks :</span>
-                           <span>Google, Javascript</span>
-                        </li>
-                     </ul>
-                     <a href="https://qr-codes-generate.netlify.app/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-8">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-8-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Convert Case</h2>
-                           <span>Website & Extensions</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Convert Case</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>1 Year</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Frontend Developer</span>
-                        </li>
-                        <li>
-                           <span>Frameworks :</span>
-                           <span>React js</span>
-                        </li>
-                     </ul>
-                     <a href="https://converter-case.netlify.app/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-9">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-9-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Speedometer</h2>
-                           <span>Web App</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Speedometer</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>1 Year</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Frontend Developer</span>
-                        </li>
-                        <li>
-                           <span>Frameworks :</span>
-                           <span>Google, Javascript</span>
-                        </li>
-                     </ul>
-                     <a href="https://speedo-meter.netlify.app/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-10">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-10-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Rajesh Chavda Farm - Bhoddar</h2>
-                           <span>Website</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Rajesh Chavda Farm - Bhoddar</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>5 Month</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Frontend Developer</span>
-                        </li>
-                        <li>
-                           <span>Frameworks :</span>
-                           <span>HTML, CSS, Javascript</span>
-                        </li>
-                     </ul>
-                     <a href="https://rajeshchavdafarm.netlify.app/" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-         <!-- Single Project Details Starts -->
-         <div class="single-project-item" id="project-11">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-11-big.png" alt="">
-                     <div>
-                        <div>
-                           <h2>Rajesh & Sharda's Wedding Reminder</h2>
-                           <span>Website</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Rajesh & Sharda's Wedding Reminder</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>2 Month</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Frontend Developer</span>
-                        </li>
-                        <li>
-                           <span>Frameworks :</span>
-                           <span>HTML, CSS, Javascript, Google</span>
-                        </li>
-                     </ul>
-                     <a href="https://wedding-reminder.netlify.app" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
-          <!-- Single Project Details Starts -->
-          <div class="single-project-item" id="project-12">
-            <!-- Back Portfolio Starts -->
-            <div class="back-to-portfolio" onclick="backToPorfolio()">
-               <div class="squares">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-               </div>
-            </div>
-            <!-- Back Portfolio Ends -->
-            <div>
-               <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
-                  <div class="heading">
-                     <img src="img/projects/project-12-big.jpg" alt="">
-                     <div>
-                        <div>
-                           <h2>Drawing Boards</h2>
-                           <span>Web App</span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="content">
-                     <ul>
-                        <li>
-                           <span>Client :</span>
-                           <span>Drawing Boards</span>
-                        </li>
-                        <li>
-                           <span>Duration :</span>
-                           <span>2 Month</span>
-                        </li>
-                        <li>
-                           <span>Role :</span>
-                           <span>Full Stack Developer</span>
-                        </li>
-                        <li>
-                           <span>Frameworks :</span>
-                           <span>HTML, CSS, Javascript</span>
-                        </li>
-                     </ul>
-                     <a href="https://drawing-boards.netlify.app" target="_blank" class="btn-secondary">
-                        <div>
-                           <span> Preview </span>
-                           <span> Preview </span>
-                        </div>
-                     </a>
-                  </div>
-               </div>
-               <!-- Portfolio Single Item Details Ends -->
-               <!-- Portfolio Navigation Starts -->
-               <div class="arrows">
-                  <div>
-                     <div class="arrow up top-project" onclick="TopProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 19 L 20.5 13 L 26 19 L 23 19 L 23 25 L 18 25 L 18 19 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-                  <div>
-                     <div class="arrow down bottom-project" onclick="BottomProject()">
-                        <div class="arrow-inner">
-                           <svg class="main-arrow" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                           <svg class="hover" width="40" height="40" xmlns="http://www.w3.org/2000/svg" version="1.1">
-                              <path d="M 15 21 L 20.5 27 L 26 21 L 23 21 L 23 15 L 18 15 L 18 21 z"></path>
-                           </svg>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <!-- Portfolio Navigation Ends -->
-            </div>
-         </div>
-         <!-- Single Project Details Ends -->
       </div>
       <!-- Portfolio Items Details Ends -->
       <!-- About Section Starts -->
@@ -1506,7 +415,7 @@
                <div class="img-container">
                  <picture>
                      <source media="(min-width:990px)" srcset="img/mypicture.jpg">
-                     <img src="img/mypicture-160x160.jpg" alt="mobile picture">
+                     <img src="img/mypicture-160x160.jpg" alt="Rajesh Chavda" width="160" height="160">
                   </picture>
                </div>
                <!-- Photo Ends -->
@@ -1535,13 +444,13 @@
                               <td>Available</td>
                            </tr>
                            <tr>
-                              <td>Langages</td>
-                              <td>English, Hindi, Gujrati</td>
+                              <td>Languages</td>
+                              <td>English, Hindi, Gujarati</td>
                            </tr>
                            <tr>
                               <td>Resume</td>
                               <!-- <td><a class="accent" href="./pdf/RajeshChavda.pdf" target="_blank">Download</a></td> -->
-                              <td><a class="accent" href="./pdf/Rajesh Chavda.pdf" target="_blank">Download</a></td>
+                              <td><a class="accent" href="./pdf/Rajesh%20Chavda.pdf" target="_blank" rel="noopener" download>Download</a></td>
                            </tr>
                         </tbody></table>
                      </div>
@@ -1586,11 +495,15 @@
          <div></div>
       </div>
       <!-- Animated Layers Ends -->
+      <div class="pf-toast" id="pf-toast" role="status" aria-live="polite"></div>
+      <!-- Crawlable project index (regenerated at build time by scripts/build.js) -->
+      <nav id="seo-projects" class="pf-sr" aria-label="Project index"><!--SEO_PROJECTS_START--><ul></ul><!--SEO_PROJECTS_END--></nav>
       <!-- Template JS File -->
       <script src="js/custom.js"></script>
       <!-- Color Switcher JS File / Only Demo -->
       <script src="js/colorswitcher.js"></script>
+      <!-- Dynamic projects: Netlify data, search, filters -->
+      <script src="js/portfolio.js"></script>
       <script src="./js/pwa.js"></script>
-      <script src="./js/index.js"></script>
    
 </body></html>
